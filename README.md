@@ -109,39 +109,6 @@ The system follows a **Three-Tier Architecture**:
 3. **Data Layer** – Database (MySQL, Hibernate)
 
 ---
-
-## **How to Run the Project**
-
-1. Clone the repository:
-
-```
-git clone <repository-url>
-```
-
-2. Open the project in IDE (Eclipse / STS / IntelliJ)
-
-3. Configure database in `application.properties`:
-
-```
-spring.datasource.url=jdbc:mysql://localhost:3306/vica_hydrate
-spring.datasource.username=root
-spring.datasource.password=your_password
-```
-
-4. Run the Spring Boot application:
-
-```
-Run as Spring Boot App
-```
-
-5. Open browser:
-
-```
-http://localhost:8080
-```
-
----
-
 ## **Database Overview**
 
 ### **Product Table**
